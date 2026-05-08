@@ -1,0 +1,7 @@
+name = "myvibe-worker"
+main = "myvibe_worker.js"
+compatibility_date = "2024-01-01"
+
+[[r2_buckets]]
+binding = "MYVIBE_BUCKET"
+bucket_name = "myvibe-songs"
